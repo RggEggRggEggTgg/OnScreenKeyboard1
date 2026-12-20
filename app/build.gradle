@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'org.onscreen.keyboard'; compileSdk 35
+ defaultConfig { applicationId 'org.onscreen.keyboard'; minSdk 26; targetSdk 32; versionCode 1; versionName '1.0' }
+}
